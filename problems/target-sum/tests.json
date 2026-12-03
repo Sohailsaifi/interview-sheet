@@ -1,0 +1,14 @@
+[
+  {"name":"example: two ways to make 2","args":[[2,1,1],2],"expected":2},
+  {"name":"example: a zero doubles the count","args":[[1,0],1],"expected":2},
+  {"name":"single number, plus","args":[[5],5],"expected":1},
+  {"name":"single number, minus","args":[[5],-5],"expected":1},
+  {"name":"single number, no way","args":[[5],3],"expected":0},
+  {"name":"target beyond the total","args":[[1,2],4],"expected":0},
+  {"name":"all zeros","args":[[0,0,0],0],"expected":8},
+  {"name":"negative target","args":[[3,1,2,1],-1],"expected":3},
+  {"name":"largest: 20 random numbers","args":[[50,40,37,43,36,35,41,28,22,10,31,32,22,28,27,23,47,45,9,35],11],"expected":5409},
+  {"name":"largest: 20 zeros","args":[[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],0],"expected":1048576},
+  {"name":"largest: 20 ones","args":[[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],0],"expected":184756},
+  {"name":"largest: total 999, target -999","args":[[50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,49],-999],"expected":1}
+]

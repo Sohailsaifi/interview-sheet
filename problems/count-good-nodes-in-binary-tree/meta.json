@@ -1,0 +1,18 @@
+{
+  "slug": "count-good-nodes-in-binary-tree",
+  "title": "Count Good Nodes in Binary Tree",
+  "pattern": "tree-dfs",
+  "difficulty": "Medium",
+  "leetcode": "count-good-nodes-in-binary-tree",
+  "harness": {
+    "kind": "function",
+    "method": "goodNodes",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "int"
+  }
+}

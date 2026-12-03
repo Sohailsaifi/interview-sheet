@@ -1,0 +1,18 @@
+{
+  "slug": "redundant-connection",
+  "title": "Redundant Connection",
+  "pattern": "union-find",
+  "difficulty": "Medium",
+  "leetcode": "redundant-connection",
+  "harness": {
+    "kind": "function",
+    "method": "findRedundantConnection",
+    "params": [
+      {
+        "name": "edges",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

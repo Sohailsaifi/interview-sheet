@@ -1,0 +1,19 @@
+{
+  "slug": "group-anagrams",
+  "title": "Group Anagrams",
+  "pattern": "hashing",
+  "difficulty": "Medium",
+  "leetcode": "group-anagrams",
+  "harness": {
+    "kind": "function",
+    "method": "groupAnagrams",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      }
+    ],
+    "returns": "list<list<string>>",
+    "compare": "unordered-deep"
+  }
+}

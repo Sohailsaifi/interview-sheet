@@ -1,0 +1,19 @@
+{
+  "slug": "n-queens",
+  "title": "N-Queens",
+  "pattern": "backtracking",
+  "difficulty": "Hard",
+  "leetcode": "n-queens",
+  "harness": {
+    "kind": "function",
+    "method": "solveNQueens",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "list<list<string>>",
+    "compare": "unordered"
+  }
+}

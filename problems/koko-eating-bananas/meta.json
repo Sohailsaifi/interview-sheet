@@ -1,0 +1,22 @@
+{
+  "slug": "koko-eating-bananas",
+  "title": "Koko Eating Bananas",
+  "pattern": "binary-search",
+  "difficulty": "Medium",
+  "leetcode": "koko-eating-bananas",
+  "harness": {
+    "kind": "function",
+    "method": "minEatingSpeed",
+    "params": [
+      {
+        "name": "piles",
+        "type": "int[]"
+      },
+      {
+        "name": "h",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

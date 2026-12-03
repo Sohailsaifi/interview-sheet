@@ -1,0 +1,22 @@
+{
+  "slug": "subarray-sum-equals-k",
+  "title": "Subarray Sum Equals K",
+  "pattern": "prefix-sum",
+  "difficulty": "Medium",
+  "leetcode": "subarray-sum-equals-k",
+  "harness": {
+    "kind": "function",
+    "method": "subarraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

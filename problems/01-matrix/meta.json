@@ -1,0 +1,18 @@
+{
+  "slug": "01-matrix",
+  "title": "01 Matrix",
+  "pattern": "graphs",
+  "difficulty": "Medium",
+  "leetcode": "01-matrix",
+  "harness": {
+    "kind": "function",
+    "method": "updateMatrix",
+    "params": [
+      {
+        "name": "mat",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int[][]"
+  }
+}

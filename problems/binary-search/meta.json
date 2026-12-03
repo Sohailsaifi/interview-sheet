@@ -1,0 +1,22 @@
+{
+  "slug": "binary-search",
+  "title": "Binary Search",
+  "pattern": "binary-search",
+  "difficulty": "Easy",
+  "leetcode": "binary-search",
+  "harness": {
+    "kind": "function",
+    "method": "search",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

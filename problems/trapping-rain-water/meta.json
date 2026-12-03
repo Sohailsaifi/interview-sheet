@@ -1,0 +1,18 @@
+{
+  "slug": "trapping-rain-water",
+  "title": "Trapping Rain Water",
+  "pattern": "two-pointers",
+  "difficulty": "Hard",
+  "leetcode": "trapping-rain-water",
+  "harness": {
+    "kind": "function",
+    "method": "trap",
+    "params": [
+      {
+        "name": "height",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

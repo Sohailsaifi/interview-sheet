@@ -1,0 +1,18 @@
+{
+  "slug": "linked-list-cycle-ii",
+  "title": "Linked List Cycle II",
+  "pattern": "fast-slow-pointers",
+  "difficulty": "Medium",
+  "leetcode": "linked-list-cycle-ii",
+  "harness": {
+    "kind": "function",
+    "method": "detectCycle",
+    "params": [
+      {
+        "name": "head",
+        "type": "cycle-list"
+      }
+    ],
+    "returns": "ListNode-ref"
+  }
+}

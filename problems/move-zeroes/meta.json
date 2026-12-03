@@ -1,0 +1,19 @@
+{
+  "slug": "move-zeroes",
+  "title": "Move Zeroes",
+  "pattern": "two-pointers",
+  "difficulty": "Easy",
+  "leetcode": "move-zeroes",
+  "harness": {
+    "kind": "function",
+    "method": "moveZeroes",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "void",
+    "inplace": "nums"
+  }
+}

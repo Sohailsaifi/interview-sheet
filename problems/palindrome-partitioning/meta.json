@@ -1,0 +1,19 @@
+{
+  "slug": "palindrome-partitioning",
+  "title": "Palindrome Partitioning",
+  "pattern": "backtracking",
+  "difficulty": "Medium",
+  "leetcode": "palindrome-partitioning",
+  "harness": {
+    "kind": "function",
+    "method": "partition",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returns": "list<list<string>>",
+    "compare": "unordered"
+  }
+}

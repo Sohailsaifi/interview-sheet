@@ -1,0 +1,23 @@
+{
+  "slug": "k-closest-points-to-origin",
+  "title": "K Closest Points to Origin",
+  "pattern": "heaps",
+  "difficulty": "Medium",
+  "leetcode": "k-closest-points-to-origin",
+  "harness": {
+    "kind": "function",
+    "method": "kClosest",
+    "params": [
+      {
+        "name": "points",
+        "type": "int[][]"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "int[][]",
+    "compare": "unordered"
+  }
+}

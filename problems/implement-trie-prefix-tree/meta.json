@@ -1,0 +1,44 @@
+{
+  "slug": "implement-trie-prefix-tree",
+  "title": "Implement Trie (Prefix Tree)",
+  "pattern": "tries",
+  "difficulty": "Medium",
+  "leetcode": "implement-trie-prefix-tree",
+  "harness": {
+    "kind": "design",
+    "class": "Trie",
+    "constructor": [],
+    "methods": [
+      {
+        "name": "insert",
+        "params": [
+          {
+            "name": "word",
+            "type": "string"
+          }
+        ],
+        "returns": "void"
+      },
+      {
+        "name": "search",
+        "params": [
+          {
+            "name": "word",
+            "type": "string"
+          }
+        ],
+        "returns": "bool"
+      },
+      {
+        "name": "startsWith",
+        "params": [
+          {
+            "name": "prefix",
+            "type": "string"
+          }
+        ],
+        "returns": "bool"
+      }
+    ]
+  }
+}

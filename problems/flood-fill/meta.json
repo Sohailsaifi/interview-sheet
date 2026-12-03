@@ -1,0 +1,30 @@
+{
+  "slug": "flood-fill",
+  "title": "Flood Fill",
+  "pattern": "graphs",
+  "difficulty": "Easy",
+  "leetcode": "flood-fill",
+  "harness": {
+    "kind": "function",
+    "method": "floodFill",
+    "params": [
+      {
+        "name": "image",
+        "type": "int[][]"
+      },
+      {
+        "name": "sr",
+        "type": "int"
+      },
+      {
+        "name": "sc",
+        "type": "int"
+      },
+      {
+        "name": "color",
+        "type": "int"
+      }
+    ],
+    "returns": "int[][]"
+  }
+}

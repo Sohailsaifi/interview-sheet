@@ -1,0 +1,18 @@
+{
+  "slug": "number-of-provinces",
+  "title": "Number of Provinces",
+  "pattern": "union-find",
+  "difficulty": "Medium",
+  "leetcode": "number-of-provinces",
+  "harness": {
+    "kind": "function",
+    "method": "findCircleNum",
+    "params": [
+      {
+        "name": "isConnected",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

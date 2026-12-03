@@ -1,0 +1,11 @@
+[
+  {"name":"example: five parts","args":["abacdeedfg"],"expected":[3,1,4,1,1]},
+  {"name":"example: one part","args":["chaichai"],"expected":[8]},
+  {"name":"single letter","args":["z"],"expected":[1]},
+  {"name":"all different","args":["abc"],"expected":[1,1,1]},
+  {"name":"first letter comes back at the end","args":["abca"],"expected":[4]},
+  {"name":"all the same","args":["aaaa"],"expected":[4]},
+  {"name":"nested ranges","args":["abccbadeed"],"expected":[6,4]},
+  {"name":"large: blocks of separate letters","args":["mmmwmfffmwmwfwfmmffmfwwwwfffwwffmmfmmosoooppopospssososppssppopoopspppsooopsspooososspoppppsopoospsopshddedhddedehdhhhdhhehdehddhehehedhdeeddehexkxkkkxkxkikxkikxkiixkkiixikikxikxixiiikxxkixkiixxiiikkkiijljclccccllcjjljcjjlccljcllcjcclcccjlllclbnbnbnnbvvnvnbvbnbbbvnnbbvbvvvnvnvvvbvbvvnnbbvnnbnbbvvbvbbvzzrgrzrrrzzrggzrgzgggrrzzrgrggggzgggggggrgyuytttuututttyyyyuyyyyyutyttyutyutyttuuutuyuuyuututuuuutttytaaqqqqqqaqaqaaqqaaqqaqqaaqaaaqaqaqaaaqaqaqaqaqqaaaaaaqaaaqqqqaqqqaqqa"],"expected":[37,65,42,58,41,59,42,60,69]},
+  {"name":"largest: 500 random letters","args":["prpcnkqxioefojxzyoivgexgapbrfsycdtvhesdyhajznyneefdfodqltvuybjrwbltnzjwydpymdxolsepgsdhypjpyiujvamfcwvewrnsyjwefcpyvusiekxofwnlozvnscyrvcrwhfxingfpfvvqgfuwxjchghreztuejyfzvllwcplgmamdebnvxllaevxaubwmjtkhobfpuibzqoiepaacjcoivtkoglhwazikmmdxuwbefkgrrrllkmzurgfmssmdbfbpocxrcqxpxwddfeyuwlqgfkwqoyaycmemixomufzrjzcxvfbbhuxeahdswrqfuilzfpzenqrbaimwenooewzjehmlwjgcctllcqhduaqbskbyscxleqeucbxqryaevkanbwerylrizcdnrmduhmywvgobwdggpazxcducskdavoupnnklyvkzxmzyfyqgypvmaruzeottlufpvhjajmniplxdykgqfnozwglkqaaqq"],"expected":[500]}
+]

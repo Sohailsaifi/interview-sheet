@@ -1,0 +1,18 @@
+{
+  "slug": "contiguous-array",
+  "title": "Contiguous Array",
+  "pattern": "prefix-sum",
+  "difficulty": "Medium",
+  "leetcode": "contiguous-array",
+  "harness": {
+    "kind": "function",
+    "method": "findMaxLength",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

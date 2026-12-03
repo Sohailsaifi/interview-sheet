@@ -1,0 +1,22 @@
+{
+  "slug": "minimum-size-subarray-sum",
+  "title": "Minimum Size Subarray Sum",
+  "pattern": "sliding-window",
+  "difficulty": "Medium",
+  "leetcode": "minimum-size-subarray-sum",
+  "harness": {
+    "kind": "function",
+    "method": "minSubArrayLen",
+    "params": [
+      {
+        "name": "target",
+        "type": "int"
+      },
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

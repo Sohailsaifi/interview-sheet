@@ -1,0 +1,18 @@
+{
+  "slug": "valid-sudoku",
+  "title": "Valid Sudoku",
+  "pattern": "hashing",
+  "difficulty": "Medium",
+  "leetcode": "valid-sudoku",
+  "harness": {
+    "kind": "function",
+    "method": "isValidSudoku",
+    "params": [
+      {
+        "name": "board",
+        "type": "char[][]"
+      }
+    ],
+    "returns": "bool"
+  }
+}

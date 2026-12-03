@@ -1,0 +1,19 @@
+{
+  "slug": "convert-sorted-array-to-binary-search-tree",
+  "title": "Convert Sorted Array to Binary Search Tree",
+  "pattern": "tree-dfs",
+  "difficulty": "Easy",
+  "leetcode": "convert-sorted-array-to-binary-search-tree",
+  "harness": {
+    "kind": "function",
+    "method": "sortedArrayToBST",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "TreeNode",
+    "compare": "validator"
+  }
+}

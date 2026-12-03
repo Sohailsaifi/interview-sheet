@@ -1,0 +1,26 @@
+{
+  "slug": "network-delay-time",
+  "title": "Network Delay Time",
+  "pattern": "shortest-path",
+  "difficulty": "Medium",
+  "leetcode": "network-delay-time",
+  "harness": {
+    "kind": "function",
+    "method": "networkDelayTime",
+    "params": [
+      {
+        "name": "times",
+        "type": "int[][]"
+      },
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

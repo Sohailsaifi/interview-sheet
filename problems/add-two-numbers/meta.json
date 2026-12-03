@@ -1,0 +1,22 @@
+{
+  "slug": "add-two-numbers",
+  "title": "Add Two Numbers",
+  "pattern": "linked-list",
+  "difficulty": "Medium",
+  "leetcode": "add-two-numbers",
+  "harness": {
+    "kind": "function",
+    "method": "addTwoNumbers",
+    "params": [
+      {
+        "name": "l1",
+        "type": "ListNode"
+      },
+      {
+        "name": "l2",
+        "type": "ListNode"
+      }
+    ],
+    "returns": "ListNode"
+  }
+}

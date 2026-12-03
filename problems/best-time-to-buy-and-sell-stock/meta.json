@@ -1,0 +1,18 @@
+{
+  "slug": "best-time-to-buy-and-sell-stock",
+  "title": "Best Time to Buy and Sell Stock",
+  "pattern": "sliding-window",
+  "difficulty": "Easy",
+  "leetcode": "best-time-to-buy-and-sell-stock",
+  "harness": {
+    "kind": "function",
+    "method": "maxProfit",
+    "params": [
+      {
+        "name": "prices",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

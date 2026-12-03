@@ -1,0 +1,22 @@
+{
+  "slug": "remove-nth-node-from-end-of-list",
+  "title": "Remove Nth Node From End of List",
+  "pattern": "linked-list",
+  "difficulty": "Medium",
+  "leetcode": "remove-nth-node-from-end-of-list",
+  "harness": {
+    "kind": "function",
+    "method": "removeNthFromEnd",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      },
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "ListNode"
+  }
+}

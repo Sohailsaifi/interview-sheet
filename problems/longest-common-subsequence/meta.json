@@ -1,0 +1,22 @@
+{
+  "slug": "longest-common-subsequence",
+  "title": "Longest Common Subsequence",
+  "pattern": "dp-2d",
+  "difficulty": "Medium",
+  "leetcode": "longest-common-subsequence",
+  "harness": {
+    "kind": "function",
+    "method": "longestCommonSubsequence",
+    "params": [
+      {
+        "name": "text1",
+        "type": "string"
+      },
+      {
+        "name": "text2",
+        "type": "string"
+      }
+    ],
+    "returns": "int"
+  }
+}

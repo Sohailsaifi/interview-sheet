@@ -1,0 +1,18 @@
+{
+  "slug": "validate-binary-search-tree",
+  "title": "Validate Binary Search Tree",
+  "pattern": "tree-dfs",
+  "difficulty": "Medium",
+  "leetcode": "validate-binary-search-tree",
+  "harness": {
+    "kind": "function",
+    "method": "isValidBST",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "bool"
+  }
+}

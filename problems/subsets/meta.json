@@ -1,0 +1,19 @@
+{
+  "slug": "subsets",
+  "title": "Subsets",
+  "pattern": "backtracking",
+  "difficulty": "Medium",
+  "leetcode": "subsets",
+  "harness": {
+    "kind": "function",
+    "method": "subsets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "list<list<int>>",
+    "compare": "unordered-deep"
+  }
+}

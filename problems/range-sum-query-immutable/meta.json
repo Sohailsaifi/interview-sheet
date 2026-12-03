@@ -1,0 +1,33 @@
+{
+  "slug": "range-sum-query-immutable",
+  "title": "Range Sum Query - Immutable",
+  "pattern": "prefix-sum",
+  "difficulty": "Easy",
+  "leetcode": "range-sum-query-immutable",
+  "harness": {
+    "kind": "design",
+    "class": "NumArray",
+    "constructor": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "methods": [
+      {
+        "name": "sumRange",
+        "params": [
+          {
+            "name": "left",
+            "type": "int"
+          },
+          {
+            "name": "right",
+            "type": "int"
+          }
+        ],
+        "returns": "int"
+      }
+    ]
+  }
+}

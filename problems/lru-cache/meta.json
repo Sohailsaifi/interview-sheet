@@ -1,0 +1,43 @@
+{
+  "slug": "lru-cache",
+  "title": "LRU Cache",
+  "pattern": "linked-list",
+  "difficulty": "Medium",
+  "leetcode": "lru-cache",
+  "harness": {
+    "kind": "design",
+    "class": "LRUCache",
+    "constructor": [
+      {
+        "name": "capacity",
+        "type": "int"
+      }
+    ],
+    "methods": [
+      {
+        "name": "get",
+        "params": [
+          {
+            "name": "key",
+            "type": "int"
+          }
+        ],
+        "returns": "int"
+      },
+      {
+        "name": "put",
+        "params": [
+          {
+            "name": "key",
+            "type": "int"
+          },
+          {
+            "name": "value",
+            "type": "int"
+          }
+        ],
+        "returns": "void"
+      }
+    ]
+  }
+}

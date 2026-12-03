@@ -1,0 +1,23 @@
+{
+  "slug": "top-k-frequent-elements",
+  "title": "Top K Frequent Elements",
+  "pattern": "heaps",
+  "difficulty": "Medium",
+  "leetcode": "top-k-frequent-elements",
+  "harness": {
+    "kind": "function",
+    "method": "topKFrequent",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]",
+    "compare": "unordered"
+  }
+}

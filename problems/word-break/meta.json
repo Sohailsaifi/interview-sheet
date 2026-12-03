@@ -1,0 +1,22 @@
+{
+  "slug": "word-break",
+  "title": "Word Break",
+  "pattern": "dp-1d",
+  "difficulty": "Medium",
+  "leetcode": "word-break",
+  "harness": {
+    "kind": "function",
+    "method": "wordBreak",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "wordDict",
+        "type": "list<string>"
+      }
+    ],
+    "returns": "bool"
+  }
+}

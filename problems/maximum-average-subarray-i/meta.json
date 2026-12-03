@@ -1,0 +1,22 @@
+{
+  "slug": "maximum-average-subarray-i",
+  "title": "Maximum Average Subarray I",
+  "pattern": "sliding-window",
+  "difficulty": "Easy",
+  "leetcode": "maximum-average-subarray-i",
+  "harness": {
+    "kind": "function",
+    "method": "findMaxAverage",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "double"
+  }
+}

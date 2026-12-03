@@ -1,0 +1,18 @@
+{
+  "slug": "longest-increasing-subsequence",
+  "title": "Longest Increasing Subsequence",
+  "pattern": "dp-1d",
+  "difficulty": "Medium",
+  "leetcode": "longest-increasing-subsequence",
+  "harness": {
+    "kind": "function",
+    "method": "lengthOfLIS",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

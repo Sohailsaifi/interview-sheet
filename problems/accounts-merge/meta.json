@@ -1,0 +1,19 @@
+{
+  "slug": "accounts-merge",
+  "title": "Accounts Merge",
+  "pattern": "union-find",
+  "difficulty": "Medium",
+  "leetcode": "accounts-merge",
+  "harness": {
+    "kind": "function",
+    "method": "accountsMerge",
+    "params": [
+      {
+        "name": "accounts",
+        "type": "list<list<string>>"
+      }
+    ],
+    "returns": "list<list<string>>",
+    "compare": "unordered"
+  }
+}

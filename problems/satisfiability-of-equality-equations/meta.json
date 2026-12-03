@@ -1,0 +1,18 @@
+{
+  "slug": "satisfiability-of-equality-equations",
+  "title": "Satisfiability of Equality Equations",
+  "pattern": "union-find",
+  "difficulty": "Medium",
+  "leetcode": "satisfiability-of-equality-equations",
+  "harness": {
+    "kind": "function",
+    "method": "equationsPossible",
+    "params": [
+      {
+        "name": "equations",
+        "type": "string[]"
+      }
+    ],
+    "returns": "bool"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "number-of-islands",
+  "title": "Number of Islands",
+  "pattern": "graphs",
+  "difficulty": "Medium",
+  "leetcode": "number-of-islands",
+  "harness": {
+    "kind": "function",
+    "method": "numIslands",
+    "params": [
+      {
+        "name": "grid",
+        "type": "char[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

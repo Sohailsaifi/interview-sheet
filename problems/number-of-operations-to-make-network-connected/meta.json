@@ -1,0 +1,22 @@
+{
+  "slug": "number-of-operations-to-make-network-connected",
+  "title": "Number of Operations to Make Network Connected",
+  "pattern": "union-find",
+  "difficulty": "Medium",
+  "leetcode": "number-of-operations-to-make-network-connected",
+  "harness": {
+    "kind": "function",
+    "method": "makeConnected",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "connections",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

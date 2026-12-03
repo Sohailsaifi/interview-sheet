@@ -1,0 +1,22 @@
+{
+  "slug": "kth-smallest-element-in-a-bst",
+  "title": "Kth Smallest Element in a BST",
+  "pattern": "tree-dfs",
+  "difficulty": "Medium",
+  "leetcode": "kth-smallest-element-in-a-bst",
+  "harness": {
+    "kind": "function",
+    "method": "kthSmallest",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

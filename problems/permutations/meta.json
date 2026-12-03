@@ -1,0 +1,19 @@
+{
+  "slug": "permutations",
+  "title": "Permutations",
+  "pattern": "backtracking",
+  "difficulty": "Medium",
+  "leetcode": "permutations",
+  "harness": {
+    "kind": "function",
+    "method": "permute",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "list<list<int>>",
+    "compare": "unordered"
+  }
+}

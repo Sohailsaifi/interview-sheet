@@ -1,0 +1,22 @@
+{
+  "slug": "insert-interval",
+  "title": "Insert Interval",
+  "pattern": "intervals",
+  "difficulty": "Medium",
+  "leetcode": "insert-interval",
+  "harness": {
+    "kind": "function",
+    "method": "insert",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "int[][]"
+      },
+      {
+        "name": "newInterval",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[][]"
+  }
+}

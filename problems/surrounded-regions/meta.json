@@ -1,0 +1,19 @@
+{
+  "slug": "surrounded-regions",
+  "title": "Surrounded Regions",
+  "pattern": "graphs",
+  "difficulty": "Medium",
+  "leetcode": "surrounded-regions",
+  "harness": {
+    "kind": "function",
+    "method": "solve",
+    "params": [
+      {
+        "name": "board",
+        "type": "char[][]"
+      }
+    ],
+    "returns": "void",
+    "inplace": "board"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "palindromic-substrings",
+  "title": "Palindromic Substrings",
+  "pattern": "dp-2d",
+  "difficulty": "Medium",
+  "leetcode": "palindromic-substrings",
+  "harness": {
+    "kind": "function",
+    "method": "countSubstrings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returns": "int"
+  }
+}

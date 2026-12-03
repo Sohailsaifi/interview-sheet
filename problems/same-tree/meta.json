@@ -1,0 +1,22 @@
+{
+  "slug": "same-tree",
+  "title": "Same Tree",
+  "pattern": "tree-dfs",
+  "difficulty": "Easy",
+  "leetcode": "same-tree",
+  "harness": {
+    "kind": "function",
+    "method": "isSameTree",
+    "params": [
+      {
+        "name": "p",
+        "type": "TreeNode"
+      },
+      {
+        "name": "q",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "bool"
+  }
+}

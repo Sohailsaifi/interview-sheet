@@ -1,0 +1,22 @@
+{
+  "slug": "path-sum",
+  "title": "Path Sum",
+  "pattern": "tree-dfs",
+  "difficulty": "Easy",
+  "leetcode": "path-sum",
+  "harness": {
+    "kind": "function",
+    "method": "hasPathSum",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "targetSum",
+        "type": "int"
+      }
+    ],
+    "returns": "bool"
+  }
+}

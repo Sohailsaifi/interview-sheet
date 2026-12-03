@@ -1,0 +1,22 @@
+{
+  "slug": "sliding-window-maximum",
+  "title": "Sliding Window Maximum",
+  "pattern": "sliding-window",
+  "difficulty": "Hard",
+  "leetcode": "sliding-window-maximum",
+  "harness": {
+    "kind": "function",
+    "method": "maxSlidingWindow",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

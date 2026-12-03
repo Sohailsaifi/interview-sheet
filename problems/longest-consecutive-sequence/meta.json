@@ -1,0 +1,18 @@
+{
+  "slug": "longest-consecutive-sequence",
+  "title": "Longest Consecutive Sequence",
+  "pattern": "hashing",
+  "difficulty": "Medium",
+  "leetcode": "longest-consecutive-sequence",
+  "harness": {
+    "kind": "function",
+    "method": "longestConsecutive",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

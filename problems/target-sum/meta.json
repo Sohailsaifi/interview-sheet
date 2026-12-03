@@ -1,0 +1,22 @@
+{
+  "slug": "target-sum",
+  "title": "Target Sum",
+  "pattern": "dp-2d",
+  "difficulty": "Medium",
+  "leetcode": "target-sum",
+  "harness": {
+    "kind": "function",
+    "method": "findTargetSumWays",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

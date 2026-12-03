@@ -1,0 +1,18 @@
+{
+  "slug": "majority-element",
+  "title": "Majority Element",
+  "pattern": "hashing",
+  "difficulty": "Easy",
+  "leetcode": "majority-element",
+  "harness": {
+    "kind": "function",
+    "method": "majorityElement",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

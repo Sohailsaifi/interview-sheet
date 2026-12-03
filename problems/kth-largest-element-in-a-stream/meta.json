@@ -1,0 +1,33 @@
+{
+  "slug": "kth-largest-element-in-a-stream",
+  "title": "Kth Largest Element in a Stream",
+  "pattern": "heaps",
+  "difficulty": "Easy",
+  "leetcode": "kth-largest-element-in-a-stream",
+  "harness": {
+    "kind": "design",
+    "class": "KthLargest",
+    "constructor": [
+      {
+        "name": "k",
+        "type": "int"
+      },
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "methods": [
+      {
+        "name": "add",
+        "params": [
+          {
+            "name": "val",
+            "type": "int"
+          }
+        ],
+        "returns": "int"
+      }
+    ]
+  }
+}

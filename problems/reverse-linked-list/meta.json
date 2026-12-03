@@ -1,0 +1,18 @@
+{
+  "slug": "reverse-linked-list",
+  "title": "Reverse Linked List",
+  "pattern": "linked-list",
+  "difficulty": "Easy",
+  "leetcode": "reverse-linked-list",
+  "harness": {
+    "kind": "function",
+    "method": "reverseList",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "returns": "ListNode"
+  }
+}

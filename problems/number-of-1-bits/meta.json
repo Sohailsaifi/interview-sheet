@@ -1,0 +1,18 @@
+{
+  "slug": "number-of-1-bits",
+  "title": "Number of 1 Bits",
+  "pattern": "bit-manipulation",
+  "difficulty": "Easy",
+  "leetcode": "number-of-1-bits",
+  "harness": {
+    "kind": "function",
+    "method": "hammingWeight",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

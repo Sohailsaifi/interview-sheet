@@ -1,0 +1,18 @@
+{
+  "slug": "daily-temperatures",
+  "title": "Daily Temperatures",
+  "pattern": "monotonic-stack",
+  "difficulty": "Medium",
+  "leetcode": "daily-temperatures",
+  "harness": {
+    "kind": "function",
+    "method": "dailyTemperatures",
+    "params": [
+      {
+        "name": "temperatures",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "evaluate-reverse-polish-notation",
+  "title": "Evaluate Reverse Polish Notation",
+  "pattern": "monotonic-stack",
+  "difficulty": "Medium",
+  "leetcode": "evaluate-reverse-polish-notation",
+  "harness": {
+    "kind": "function",
+    "method": "evalRPN",
+    "params": [
+      {
+        "name": "tokens",
+        "type": "string[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

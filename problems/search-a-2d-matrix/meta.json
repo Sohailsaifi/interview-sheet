@@ -1,0 +1,22 @@
+{
+  "slug": "search-a-2d-matrix",
+  "title": "Search a 2D Matrix",
+  "pattern": "binary-search",
+  "difficulty": "Medium",
+  "leetcode": "search-a-2d-matrix",
+  "harness": {
+    "kind": "function",
+    "method": "searchMatrix",
+    "params": [
+      {
+        "name": "matrix",
+        "type": "int[][]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returns": "bool"
+  }
+}

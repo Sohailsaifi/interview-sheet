@@ -1,0 +1,22 @@
+{
+  "slug": "merge-two-sorted-lists",
+  "title": "Merge Two Sorted Lists",
+  "pattern": "linked-list",
+  "difficulty": "Easy",
+  "leetcode": "merge-two-sorted-lists",
+  "harness": {
+    "kind": "function",
+    "method": "mergeTwoLists",
+    "params": [
+      {
+        "name": "list1",
+        "type": "ListNode"
+      },
+      {
+        "name": "list2",
+        "type": "ListNode"
+      }
+    ],
+    "returns": "ListNode"
+  }
+}

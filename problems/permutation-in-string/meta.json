@@ -1,0 +1,22 @@
+{
+  "slug": "permutation-in-string",
+  "title": "Permutation in String",
+  "pattern": "sliding-window",
+  "difficulty": "Medium",
+  "leetcode": "permutation-in-string",
+  "harness": {
+    "kind": "function",
+    "method": "checkInclusion",
+    "params": [
+      {
+        "name": "s1",
+        "type": "string"
+      },
+      {
+        "name": "s2",
+        "type": "string"
+      }
+    ],
+    "returns": "bool"
+  }
+}

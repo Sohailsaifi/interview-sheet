@@ -1,0 +1,22 @@
+{
+  "slug": "task-scheduler",
+  "title": "Task Scheduler",
+  "pattern": "heaps",
+  "difficulty": "Medium",
+  "leetcode": "task-scheduler",
+  "harness": {
+    "kind": "function",
+    "method": "leastInterval",
+    "params": [
+      {
+        "name": "tasks",
+        "type": "char[]"
+      },
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

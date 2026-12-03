@@ -1,0 +1,22 @@
+{
+  "slug": "valid-anagram",
+  "title": "Valid Anagram",
+  "pattern": "hashing",
+  "difficulty": "Easy",
+  "leetcode": "valid-anagram",
+  "harness": {
+    "kind": "function",
+    "method": "isAnagram",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "returns": "bool"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "minimum-depth-of-binary-tree",
+  "title": "Minimum Depth of Binary Tree",
+  "pattern": "tree-bfs",
+  "difficulty": "Easy",
+  "leetcode": "minimum-depth-of-binary-tree",
+  "harness": {
+    "kind": "function",
+    "method": "minDepth",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "int"
+  }
+}

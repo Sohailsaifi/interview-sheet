@@ -1,0 +1,18 @@
+{
+  "slug": "maximum-depth-of-binary-tree",
+  "title": "Maximum Depth of Binary Tree",
+  "pattern": "tree-dfs",
+  "difficulty": "Easy",
+  "leetcode": "maximum-depth-of-binary-tree",
+  "harness": {
+    "kind": "function",
+    "method": "maxDepth",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "int"
+  }
+}

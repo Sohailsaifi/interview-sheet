@@ -1,0 +1,18 @@
+{
+  "slug": "missing-number",
+  "title": "Missing Number",
+  "pattern": "bit-manipulation",
+  "difficulty": "Easy",
+  "leetcode": "missing-number",
+  "harness": {
+    "kind": "function",
+    "method": "missingNumber",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

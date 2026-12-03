@@ -1,0 +1,22 @@
+{
+  "slug": "hand-of-straights",
+  "title": "Hand of Straights",
+  "pattern": "greedy",
+  "difficulty": "Medium",
+  "leetcode": "hand-of-straights",
+  "harness": {
+    "kind": "function",
+    "method": "isNStraightHand",
+    "params": [
+      {
+        "name": "hand",
+        "type": "int[]"
+      },
+      {
+        "name": "groupSize",
+        "type": "int"
+      }
+    ],
+    "returns": "bool"
+  }
+}

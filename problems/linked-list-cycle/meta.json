@@ -1,0 +1,18 @@
+{
+  "slug": "linked-list-cycle",
+  "title": "Linked List Cycle",
+  "pattern": "fast-slow-pointers",
+  "difficulty": "Easy",
+  "leetcode": "linked-list-cycle",
+  "harness": {
+    "kind": "function",
+    "method": "hasCycle",
+    "params": [
+      {
+        "name": "head",
+        "type": "cycle-list"
+      }
+    ],
+    "returns": "bool"
+  }
+}

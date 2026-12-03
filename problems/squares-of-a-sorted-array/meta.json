@@ -1,0 +1,18 @@
+{
+  "slug": "squares-of-a-sorted-array",
+  "title": "Squares of a Sorted Array",
+  "pattern": "two-pointers",
+  "difficulty": "Easy",
+  "leetcode": "squares-of-a-sorted-array",
+  "harness": {
+    "kind": "function",
+    "method": "sortedSquares",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

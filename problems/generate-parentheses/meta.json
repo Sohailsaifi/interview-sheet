@@ -1,0 +1,19 @@
+{
+  "slug": "generate-parentheses",
+  "title": "Generate Parentheses",
+  "pattern": "backtracking",
+  "difficulty": "Medium",
+  "leetcode": "generate-parentheses",
+  "harness": {
+    "kind": "function",
+    "method": "generateParenthesis",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "list<string>",
+    "compare": "unordered"
+  }
+}

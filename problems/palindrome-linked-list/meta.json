@@ -1,0 +1,18 @@
+{
+  "slug": "palindrome-linked-list",
+  "title": "Palindrome Linked List",
+  "pattern": "fast-slow-pointers",
+  "difficulty": "Easy",
+  "leetcode": "palindrome-linked-list",
+  "harness": {
+    "kind": "function",
+    "method": "isPalindrome",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "returns": "bool"
+  }
+}

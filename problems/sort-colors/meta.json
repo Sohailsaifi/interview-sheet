@@ -1,0 +1,19 @@
+{
+  "slug": "sort-colors",
+  "title": "Sort Colors",
+  "pattern": "two-pointers",
+  "difficulty": "Medium",
+  "leetcode": "sort-colors",
+  "harness": {
+    "kind": "function",
+    "method": "sortColors",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "void",
+    "inplace": "nums"
+  }
+}

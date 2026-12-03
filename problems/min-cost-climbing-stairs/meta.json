@@ -1,0 +1,18 @@
+{
+  "slug": "min-cost-climbing-stairs",
+  "title": "Min Cost Climbing Stairs",
+  "pattern": "dp-1d",
+  "difficulty": "Easy",
+  "leetcode": "min-cost-climbing-stairs",
+  "harness": {
+    "kind": "function",
+    "method": "minCostClimbingStairs",
+    "params": [
+      {
+        "name": "cost",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

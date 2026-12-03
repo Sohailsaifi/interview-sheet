@@ -1,0 +1,22 @@
+{
+  "slug": "minimum-window-substring",
+  "title": "Minimum Window Substring",
+  "pattern": "sliding-window",
+  "difficulty": "Hard",
+  "leetcode": "minimum-window-substring",
+  "harness": {
+    "kind": "function",
+    "method": "minWindow",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  }
+}

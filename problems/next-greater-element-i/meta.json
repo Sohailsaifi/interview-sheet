@@ -1,0 +1,22 @@
+{
+  "slug": "next-greater-element-i",
+  "title": "Next Greater Element I",
+  "pattern": "monotonic-stack",
+  "difficulty": "Easy",
+  "leetcode": "next-greater-element-i",
+  "harness": {
+    "kind": "function",
+    "method": "nextGreaterElement",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "int[]"
+      },
+      {
+        "name": "nums2",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

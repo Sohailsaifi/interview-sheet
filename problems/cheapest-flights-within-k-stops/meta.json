@@ -1,0 +1,34 @@
+{
+  "slug": "cheapest-flights-within-k-stops",
+  "title": "Cheapest Flights Within K Stops",
+  "pattern": "shortest-path",
+  "difficulty": "Medium",
+  "leetcode": "cheapest-flights-within-k-stops",
+  "harness": {
+    "kind": "function",
+    "method": "findCheapestPrice",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "flights",
+        "type": "int[][]"
+      },
+      {
+        "name": "src",
+        "type": "int"
+      },
+      {
+        "name": "dst",
+        "type": "int"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

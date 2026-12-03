@@ -1,0 +1,18 @@
+{
+  "slug": "contains-duplicate",
+  "title": "Contains Duplicate",
+  "pattern": "hashing",
+  "difficulty": "Easy",
+  "leetcode": "contains-duplicate",
+  "harness": {
+    "kind": "function",
+    "method": "containsDuplicate",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool"
+  }
+}

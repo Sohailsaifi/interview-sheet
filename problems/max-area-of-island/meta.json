@@ -1,0 +1,18 @@
+{
+  "slug": "max-area-of-island",
+  "title": "Max Area of Island",
+  "pattern": "graphs",
+  "difficulty": "Medium",
+  "leetcode": "max-area-of-island",
+  "harness": {
+    "kind": "function",
+    "method": "maxAreaOfIsland",
+    "params": [
+      {
+        "name": "grid",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

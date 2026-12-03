@@ -1,0 +1,19 @@
+{
+  "slug": "longest-palindromic-substring",
+  "title": "Longest Palindromic Substring",
+  "pattern": "dp-2d",
+  "difficulty": "Medium",
+  "leetcode": "longest-palindromic-substring",
+  "harness": {
+    "kind": "function",
+    "method": "longestPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returns": "string",
+    "compare": "validator"
+  }
+}

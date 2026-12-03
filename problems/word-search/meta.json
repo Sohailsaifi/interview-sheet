@@ -1,0 +1,22 @@
+{
+  "slug": "word-search",
+  "title": "Word Search",
+  "pattern": "backtracking",
+  "difficulty": "Medium",
+  "leetcode": "word-search",
+  "harness": {
+    "kind": "function",
+    "method": "exist",
+    "params": [
+      {
+        "name": "board",
+        "type": "char[][]"
+      },
+      {
+        "name": "word",
+        "type": "string"
+      }
+    ],
+    "returns": "bool"
+  }
+}

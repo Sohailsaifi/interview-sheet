@@ -1,0 +1,18 @@
+{
+  "slug": "largest-rectangle-in-histogram",
+  "title": "Largest Rectangle in Histogram",
+  "pattern": "monotonic-stack",
+  "difficulty": "Hard",
+  "leetcode": "largest-rectangle-in-histogram",
+  "harness": {
+    "kind": "function",
+    "method": "largestRectangleArea",
+    "params": [
+      {
+        "name": "heights",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

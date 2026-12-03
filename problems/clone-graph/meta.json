@@ -1,0 +1,18 @@
+{
+  "slug": "clone-graph",
+  "title": "Clone Graph",
+  "pattern": "graphs",
+  "difficulty": "Medium",
+  "leetcode": "clone-graph",
+  "harness": {
+    "kind": "function",
+    "method": "cloneGraph",
+    "params": [
+      {
+        "name": "node",
+        "type": "GraphNode"
+      }
+    ],
+    "returns": "GraphNode"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "maximum-width-of-binary-tree",
+  "title": "Maximum Width of Binary Tree",
+  "pattern": "tree-bfs",
+  "difficulty": "Medium",
+  "leetcode": "maximum-width-of-binary-tree",
+  "harness": {
+    "kind": "function",
+    "method": "widthOfBinaryTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "int"
+  }
+}

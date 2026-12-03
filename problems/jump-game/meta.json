@@ -1,0 +1,18 @@
+{
+  "slug": "jump-game",
+  "title": "Jump Game",
+  "pattern": "greedy",
+  "difficulty": "Medium",
+  "leetcode": "jump-game",
+  "harness": {
+    "kind": "function",
+    "method": "canJump",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool"
+  }
+}

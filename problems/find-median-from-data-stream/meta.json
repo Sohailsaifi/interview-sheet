@@ -1,0 +1,29 @@
+{
+  "slug": "find-median-from-data-stream",
+  "title": "Find Median from Data Stream",
+  "pattern": "heaps",
+  "difficulty": "Hard",
+  "leetcode": "find-median-from-data-stream",
+  "harness": {
+    "kind": "design",
+    "class": "MedianFinder",
+    "constructor": [],
+    "methods": [
+      {
+        "name": "addNum",
+        "params": [
+          {
+            "name": "num",
+            "type": "int"
+          }
+        ],
+        "returns": "void"
+      },
+      {
+        "name": "findMedian",
+        "params": [],
+        "returns": "double"
+      }
+    ]
+  }
+}

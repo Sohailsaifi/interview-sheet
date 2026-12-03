@@ -1,0 +1,22 @@
+{
+  "slug": "interval-list-intersections",
+  "title": "Interval List Intersections",
+  "pattern": "intervals",
+  "difficulty": "Medium",
+  "leetcode": "interval-list-intersections",
+  "harness": {
+    "kind": "function",
+    "method": "intervalIntersection",
+    "params": [
+      {
+        "name": "firstList",
+        "type": "int[][]"
+      },
+      {
+        "name": "secondList",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int[][]"
+  }
+}

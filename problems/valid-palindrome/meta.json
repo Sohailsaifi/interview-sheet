@@ -1,0 +1,18 @@
+{
+  "slug": "valid-palindrome",
+  "title": "Valid Palindrome",
+  "pattern": "two-pointers",
+  "difficulty": "Easy",
+  "leetcode": "valid-palindrome",
+  "harness": {
+    "kind": "function",
+    "method": "isPalindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returns": "bool"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "container-with-most-water",
+  "title": "Container With Most Water",
+  "pattern": "two-pointers",
+  "difficulty": "Medium",
+  "leetcode": "container-with-most-water",
+  "harness": {
+    "kind": "function",
+    "method": "maxArea",
+    "params": [
+      {
+        "name": "height",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

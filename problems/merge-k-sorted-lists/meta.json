@@ -1,0 +1,18 @@
+{
+  "slug": "merge-k-sorted-lists",
+  "title": "Merge k Sorted Lists",
+  "pattern": "heaps",
+  "difficulty": "Hard",
+  "leetcode": "merge-k-sorted-lists",
+  "harness": {
+    "kind": "function",
+    "method": "mergeKLists",
+    "params": [
+      {
+        "name": "lists",
+        "type": "ListNode[]"
+      }
+    ],
+    "returns": "ListNode"
+  }
+}

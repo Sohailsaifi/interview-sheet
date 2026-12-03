@@ -1,0 +1,22 @@
+{
+  "slug": "sum-of-two-integers",
+  "title": "Sum of Two Integers",
+  "pattern": "bit-manipulation",
+  "difficulty": "Medium",
+  "leetcode": "sum-of-two-integers",
+  "harness": {
+    "kind": "function",
+    "method": "getSum",
+    "params": [
+      {
+        "name": "a",
+        "type": "int"
+      },
+      {
+        "name": "b",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

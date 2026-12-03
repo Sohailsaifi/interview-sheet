@@ -1,0 +1,18 @@
+{
+  "slug": "find-the-duplicate-number",
+  "title": "Find the Duplicate Number",
+  "pattern": "fast-slow-pointers",
+  "difficulty": "Medium",
+  "leetcode": "find-the-duplicate-number",
+  "harness": {
+    "kind": "function",
+    "method": "findDuplicate",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "course-schedule-iv",
+  "title": "Course Schedule IV",
+  "pattern": "topological-sort",
+  "difficulty": "Medium",
+  "leetcode": "course-schedule-iv",
+  "harness": {
+    "kind": "function",
+    "method": "checkIfPrerequisite",
+    "params": [
+      {
+        "name": "numCourses",
+        "type": "int"
+      },
+      {
+        "name": "prerequisites",
+        "type": "int[][]"
+      },
+      {
+        "name": "queries",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "list<bool>"
+  }
+}

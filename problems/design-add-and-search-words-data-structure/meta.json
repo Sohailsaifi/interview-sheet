@@ -1,0 +1,34 @@
+{
+  "slug": "design-add-and-search-words-data-structure",
+  "title": "Design Add and Search Words Data Structure",
+  "pattern": "tries",
+  "difficulty": "Medium",
+  "leetcode": "design-add-and-search-words-data-structure",
+  "harness": {
+    "kind": "design",
+    "class": "WordDictionary",
+    "constructor": [],
+    "methods": [
+      {
+        "name": "addWord",
+        "params": [
+          {
+            "name": "word",
+            "type": "string"
+          }
+        ],
+        "returns": "void"
+      },
+      {
+        "name": "search",
+        "params": [
+          {
+            "name": "word",
+            "type": "string"
+          }
+        ],
+        "returns": "bool"
+      }
+    ]
+  }
+}

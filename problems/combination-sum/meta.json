@@ -1,0 +1,23 @@
+{
+  "slug": "combination-sum",
+  "title": "Combination Sum",
+  "pattern": "backtracking",
+  "difficulty": "Medium",
+  "leetcode": "combination-sum",
+  "harness": {
+    "kind": "function",
+    "method": "combinationSum",
+    "params": [
+      {
+        "name": "candidates",
+        "type": "int[]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returns": "list<list<int>>",
+    "compare": "unordered-deep"
+  }
+}

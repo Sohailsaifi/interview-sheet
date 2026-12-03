@@ -1,0 +1,15 @@
+[
+  {"name":"example: four digits","args":["1126"],"expected":5},
+  {"name":"example: zeros pin the split","args":["2101"],"expected":1},
+  {"name":"single zero","args":["0"],"expected":0},
+  {"name":"single digit","args":["7"],"expected":1},
+  {"name":"ten","args":["10"],"expected":1},
+  {"name":"27 is too big","args":["27"],"expected":1},
+  {"name":"double zero","args":["100"],"expected":0},
+  {"name":"30 is not a letter","args":["301"],"expected":0},
+  {"name":"leading zero","args":["05"],"expected":0},
+  {"name":"ten ones","args":["1111111111"],"expected":89},
+  {"name":"ends with 20","args":["12120"],"expected":3},
+  {"name":"largest: 100 digits","args":["5672011384712383871048288620315692623762118357791245941331722117195272212259566104134210282053219724"],"expected":10782720},
+  {"name":"45 ones","args":["111111111111111111111111111111111111111111111"],"expected":1836311903}
+]

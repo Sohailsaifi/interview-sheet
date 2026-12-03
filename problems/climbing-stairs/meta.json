@@ -1,0 +1,18 @@
+{
+  "slug": "climbing-stairs",
+  "title": "Climbing Stairs",
+  "pattern": "dp-1d",
+  "difficulty": "Easy",
+  "leetcode": "climbing-stairs",
+  "harness": {
+    "kind": "function",
+    "method": "climbStairs",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

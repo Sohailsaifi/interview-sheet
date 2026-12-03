@@ -1,0 +1,18 @@
+{
+  "slug": "maximum-product-subarray",
+  "title": "Maximum Product Subarray",
+  "pattern": "dp-1d",
+  "difficulty": "Medium",
+  "leetcode": "maximum-product-subarray",
+  "harness": {
+    "kind": "function",
+    "method": "maxProduct",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

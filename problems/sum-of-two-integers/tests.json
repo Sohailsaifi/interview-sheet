@@ -1,0 +1,11 @@
+[
+  {"name":"example: 13 + 6","args":[13,6],"expected":19},
+  {"name":"example: a negative and a positive","args":[-4,7],"expected":3},
+  {"name":"zeros","args":[0,0],"expected":0},
+  {"name":"both smallest","args":[-1000,-1000],"expected":-2000},
+  {"name":"both largest","args":[1000,1000],"expected":2000},
+  {"name":"cancel out","args":[1000,-1000],"expected":0},
+  {"name":"minus one plus one","args":[-1,1],"expected":0},
+  {"name":"two negatives","args":[-7,-8],"expected":-15},
+  {"name":"long carry chain","args":[1023,1],"expected":1024}
+]

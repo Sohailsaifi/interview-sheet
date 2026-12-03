@@ -1,0 +1,22 @@
+{
+  "slug": "longest-repeating-character-replacement",
+  "title": "Longest Repeating Character Replacement",
+  "pattern": "sliding-window",
+  "difficulty": "Medium",
+  "leetcode": "longest-repeating-character-replacement",
+  "harness": {
+    "kind": "function",
+    "method": "characterReplacement",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "minimum-path-sum",
+  "title": "Minimum Path Sum",
+  "pattern": "dp-2d",
+  "difficulty": "Medium",
+  "leetcode": "minimum-path-sum",
+  "harness": {
+    "kind": "function",
+    "method": "minPathSum",
+    "params": [
+      {
+        "name": "grid",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

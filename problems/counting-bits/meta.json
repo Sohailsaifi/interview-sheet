@@ -1,0 +1,18 @@
+{
+  "slug": "counting-bits",
+  "title": "Counting Bits",
+  "pattern": "bit-manipulation",
+  "difficulty": "Easy",
+  "leetcode": "counting-bits",
+  "harness": {
+    "kind": "function",
+    "method": "countBits",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

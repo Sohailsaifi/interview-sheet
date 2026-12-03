@@ -1,0 +1,19 @@
+{
+  "slug": "merge-intervals",
+  "title": "Merge Intervals",
+  "pattern": "intervals",
+  "difficulty": "Medium",
+  "leetcode": "merge-intervals",
+  "harness": {
+    "kind": "function",
+    "method": "merge",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int[][]",
+    "compare": "unordered"
+  }
+}

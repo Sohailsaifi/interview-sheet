@@ -1,0 +1,18 @@
+{
+  "slug": "minimum-number-of-arrows-to-burst-balloons",
+  "title": "Minimum Number of Arrows to Burst Balloons",
+  "pattern": "intervals",
+  "difficulty": "Medium",
+  "leetcode": "minimum-number-of-arrows-to-burst-balloons",
+  "harness": {
+    "kind": "function",
+    "method": "findMinArrowShots",
+    "params": [
+      {
+        "name": "points",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

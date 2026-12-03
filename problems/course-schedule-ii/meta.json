@@ -1,0 +1,23 @@
+{
+  "slug": "course-schedule-ii",
+  "title": "Course Schedule II",
+  "pattern": "topological-sort",
+  "difficulty": "Medium",
+  "leetcode": "course-schedule-ii",
+  "harness": {
+    "kind": "function",
+    "method": "findOrder",
+    "params": [
+      {
+        "name": "numCourses",
+        "type": "int"
+      },
+      {
+        "name": "prerequisites",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int[]",
+    "compare": "validator"
+  }
+}

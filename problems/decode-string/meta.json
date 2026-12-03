@@ -1,0 +1,18 @@
+{
+  "slug": "decode-string",
+  "title": "Decode String",
+  "pattern": "monotonic-stack",
+  "difficulty": "Medium",
+  "leetcode": "decode-string",
+  "harness": {
+    "kind": "function",
+    "method": "decodeString",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  }
+}

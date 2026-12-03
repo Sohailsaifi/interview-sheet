@@ -1,0 +1,22 @@
+{
+  "slug": "capacity-to-ship-packages-within-d-days",
+  "title": "Capacity To Ship Packages Within D Days",
+  "pattern": "binary-search",
+  "difficulty": "Medium",
+  "leetcode": "capacity-to-ship-packages-within-d-days",
+  "harness": {
+    "kind": "function",
+    "method": "shipWithinDays",
+    "params": [
+      {
+        "name": "weights",
+        "type": "int[]"
+      },
+      {
+        "name": "days",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

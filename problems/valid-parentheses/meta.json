@@ -1,0 +1,18 @@
+{
+  "slug": "valid-parentheses",
+  "title": "Valid Parentheses",
+  "pattern": "monotonic-stack",
+  "difficulty": "Easy",
+  "leetcode": "valid-parentheses",
+  "harness": {
+    "kind": "function",
+    "method": "isValid",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returns": "bool"
+  }
+}

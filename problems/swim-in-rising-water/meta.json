@@ -1,0 +1,18 @@
+{
+  "slug": "swim-in-rising-water",
+  "title": "Swim in Rising Water",
+  "pattern": "shortest-path",
+  "difficulty": "Hard",
+  "leetcode": "swim-in-rising-water",
+  "harness": {
+    "kind": "function",
+    "method": "swimInWater",
+    "params": [
+      {
+        "name": "grid",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

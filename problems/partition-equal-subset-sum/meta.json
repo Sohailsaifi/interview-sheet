@@ -1,0 +1,18 @@
+{
+  "slug": "partition-equal-subset-sum",
+  "title": "Partition Equal Subset Sum",
+  "pattern": "dp-1d",
+  "difficulty": "Medium",
+  "leetcode": "partition-equal-subset-sum",
+  "harness": {
+    "kind": "function",
+    "method": "canPartition",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool"
+  }
+}

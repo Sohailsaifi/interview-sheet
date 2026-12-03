@@ -1,0 +1,14 @@
+[
+  {"name":"example: reaches 1","args":[7],"expected":true},
+  {"name":"example: falls into a loop","args":[11],"expected":false},
+  {"name":"n = 1","args":[1],"expected":true},
+  {"name":"n = 4 starts inside the loop","args":[4],"expected":false},
+  {"name":"power of ten","args":[10],"expected":true},
+  {"name":"unhappy after a few steps","args":[3],"expected":false},
+  {"name":"happy two-digit number","args":[68],"expected":true},
+  {"name":"large happy number","args":[1000000000],"expected":true},
+  {"name":"largest int","args":[2147483647],"expected":false},
+  {"name":"nine nines","args":[999999999],"expected":false},
+  {"name":"happy after several steps","args":[78999],"expected":true},
+  {"name":"unhappy four-digit number","args":[3899],"expected":false}
+]

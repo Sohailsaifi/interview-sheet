@@ -1,0 +1,18 @@
+{
+  "slug": "find-minimum-in-rotated-sorted-array",
+  "title": "Find Minimum in Rotated Sorted Array",
+  "pattern": "binary-search",
+  "difficulty": "Medium",
+  "leetcode": "find-minimum-in-rotated-sorted-array",
+  "harness": {
+    "kind": "function",
+    "method": "findMin",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

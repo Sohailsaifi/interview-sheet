@@ -1,0 +1,18 @@
+{
+  "slug": "house-robber",
+  "title": "House Robber",
+  "pattern": "dp-1d",
+  "difficulty": "Medium",
+  "leetcode": "house-robber",
+  "harness": {
+    "kind": "function",
+    "method": "rob",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

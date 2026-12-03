@@ -1,0 +1,18 @@
+{
+  "slug": "happy-number",
+  "title": "Happy Number",
+  "pattern": "fast-slow-pointers",
+  "difficulty": "Easy",
+  "leetcode": "happy-number",
+  "harness": {
+    "kind": "function",
+    "method": "isHappy",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "bool"
+  }
+}

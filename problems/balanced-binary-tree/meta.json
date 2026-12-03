@@ -1,0 +1,18 @@
+{
+  "slug": "balanced-binary-tree",
+  "title": "Balanced Binary Tree",
+  "pattern": "tree-dfs",
+  "difficulty": "Easy",
+  "leetcode": "balanced-binary-tree",
+  "harness": {
+    "kind": "function",
+    "method": "isBalanced",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "bool"
+  }
+}

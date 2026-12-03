@@ -1,0 +1,22 @@
+{
+  "slug": "kth-largest-element-in-an-array",
+  "title": "Kth Largest Element in an Array",
+  "pattern": "heaps",
+  "difficulty": "Medium",
+  "leetcode": "kth-largest-element-in-an-array",
+  "harness": {
+    "kind": "function",
+    "method": "findKthLargest",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

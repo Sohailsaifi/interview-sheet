@@ -1,0 +1,22 @@
+{
+  "slug": "continuous-subarray-sum",
+  "title": "Continuous Subarray Sum",
+  "pattern": "prefix-sum",
+  "difficulty": "Medium",
+  "leetcode": "continuous-subarray-sum",
+  "harness": {
+    "kind": "function",
+    "method": "checkSubarraySum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "bool"
+  }
+}

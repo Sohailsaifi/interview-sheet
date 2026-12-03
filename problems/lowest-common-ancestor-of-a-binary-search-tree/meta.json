@@ -1,0 +1,26 @@
+{
+  "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+  "title": "Lowest Common Ancestor of a Binary Search Tree",
+  "pattern": "tree-dfs",
+  "difficulty": "Medium",
+  "leetcode": "lowest-common-ancestor-of-a-binary-search-tree",
+  "harness": {
+    "kind": "function",
+    "method": "lowestCommonAncestor",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      },
+      {
+        "name": "p",
+        "type": "TreeNode-ref:root"
+      },
+      {
+        "name": "q",
+        "type": "TreeNode-ref:root"
+      }
+    ],
+    "returns": "TreeNode-ref"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "edit-distance",
+  "title": "Edit Distance",
+  "pattern": "dp-2d",
+  "difficulty": "Medium",
+  "leetcode": "edit-distance",
+  "harness": {
+    "kind": "function",
+    "method": "minDistance",
+    "params": [
+      {
+        "name": "word1",
+        "type": "string"
+      },
+      {
+        "name": "word2",
+        "type": "string"
+      }
+    ],
+    "returns": "int"
+  }
+}

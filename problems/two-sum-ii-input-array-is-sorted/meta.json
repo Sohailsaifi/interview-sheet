@@ -1,0 +1,22 @@
+{
+  "slug": "two-sum-ii-input-array-is-sorted",
+  "title": "Two Sum II - Input Array Is Sorted",
+  "pattern": "two-pointers",
+  "difficulty": "Medium",
+  "leetcode": "two-sum-ii-input-array-is-sorted",
+  "harness": {
+    "kind": "function",
+    "method": "twoSum",
+    "params": [
+      {
+        "name": "numbers",
+        "type": "int[]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

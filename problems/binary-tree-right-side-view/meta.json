@@ -1,0 +1,18 @@
+{
+  "slug": "binary-tree-right-side-view",
+  "title": "Binary Tree Right Side View",
+  "pattern": "tree-bfs",
+  "difficulty": "Medium",
+  "leetcode": "binary-tree-right-side-view",
+  "harness": {
+    "kind": "function",
+    "method": "rightSideView",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "list<int>"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "find-pivot-index",
+  "title": "Find Pivot Index",
+  "pattern": "prefix-sum",
+  "difficulty": "Easy",
+  "leetcode": "find-pivot-index",
+  "harness": {
+    "kind": "function",
+    "method": "pivotIndex",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {"name":"example: NEAT","args":[[["S","T","A"],["E","A","R"],["N","O","W"]],"NEAT"],"expected":true},
+  {"name":"example: TEAR","args":[[["S","T","A"],["E","A","R"],["N","O","W"]],"TEAR"],"expected":false},
+  {"name":"single cell, match","args":[[["Q"]],"Q"],"expected":true},
+  {"name":"single cell, no match","args":[[["Q"]],"Z"],"expected":false},
+  {"name":"a cell can't be reused","args":[[["A","B"],["C","D"]],"ABA"],"expected":false},
+  {"name":"word longer than the board","args":[[["A","B"],["C","D"]],"ABDCA"],"expected":false},
+  {"name":"first path is a dead end","args":[[["C","A","A"],["A","A","A"],["B","C","D"]],"AAB"],"expected":true},
+  {"name":"case matters","args":[[["a","B"]],"AB"],"expected":false},
+  {"name":"diagonal steps are not allowed","args":[[["A","X"],["X","B"]],"AB"],"expected":false},
+  {"name":"large: 15 letters on a 6 by 6 board","args":[[["B","C","A","A","B","B"],["C","A","B","B","B","B"],["B","B","C","B","B","B"],["A","B","B","A","B","B"],["B","A","A","B","C","A"],["B","C","B","B","B","A"]],"BCBBACABCBBABBC"],"expected":true},
+  {"name":"large: two-letter board, missing letter","args":[[["A","B","B","B","B","B"],["A","B","B","B","B","B"],["A","A","A","B","B","A"],["B","A","B","A","B","A"],["A","A","A","B","B","A"],["A","A","A","A","A","A"]],"ABABABABABABAC"],"expected":false},
+  {"name":"large: two-letter board, 12 letters","args":[[["A","B","B","B","B","A"],["B","A","B","B","A","A"],["B","B","A","B","A","B"],["A","A","A","B","B","B"],["A","B","B","A","B","A"],["A","A","A","B","A","A"]],"BABBBAABBAAA"],"expected":true}
+]

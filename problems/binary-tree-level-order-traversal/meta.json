@@ -1,0 +1,18 @@
+{
+  "slug": "binary-tree-level-order-traversal",
+  "title": "Binary Tree Level Order Traversal",
+  "pattern": "tree-bfs",
+  "difficulty": "Medium",
+  "leetcode": "binary-tree-level-order-traversal",
+  "harness": {
+    "kind": "function",
+    "method": "levelOrder",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "list<list<int>>"
+  }
+}

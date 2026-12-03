@@ -1,0 +1,18 @@
+{
+  "slug": "find-eventual-safe-states",
+  "title": "Find Eventual Safe States",
+  "pattern": "topological-sort",
+  "difficulty": "Medium",
+  "leetcode": "find-eventual-safe-states",
+  "harness": {
+    "kind": "function",
+    "method": "eventualSafeNodes",
+    "params": [
+      {
+        "name": "graph",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "list<int>"
+  }
+}

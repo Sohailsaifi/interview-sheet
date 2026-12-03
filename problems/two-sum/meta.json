@@ -1,0 +1,23 @@
+{
+  "slug": "two-sum",
+  "title": "Two Sum",
+  "pattern": "hashing",
+  "difficulty": "Easy",
+  "leetcode": "two-sum",
+  "harness": {
+    "kind": "function",
+    "method": "twoSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]",
+    "compare": "unordered"
+  }
+}

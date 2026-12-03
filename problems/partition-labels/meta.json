@@ -1,0 +1,18 @@
+{
+  "slug": "partition-labels",
+  "title": "Partition Labels",
+  "pattern": "greedy",
+  "difficulty": "Medium",
+  "leetcode": "partition-labels",
+  "harness": {
+    "kind": "function",
+    "method": "partitionLabels",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returns": "list<int>"
+  }
+}

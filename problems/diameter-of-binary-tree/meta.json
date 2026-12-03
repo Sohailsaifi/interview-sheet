@@ -1,0 +1,18 @@
+{
+  "slug": "diameter-of-binary-tree",
+  "title": "Diameter of Binary Tree",
+  "pattern": "tree-dfs",
+  "difficulty": "Easy",
+  "leetcode": "diameter-of-binary-tree",
+  "harness": {
+    "kind": "function",
+    "method": "diameterOfBinaryTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "int"
+  }
+}

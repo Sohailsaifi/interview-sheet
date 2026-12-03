@@ -1,0 +1,18 @@
+{
+  "slug": "single-number",
+  "title": "Single Number",
+  "pattern": "bit-manipulation",
+  "difficulty": "Easy",
+  "leetcode": "single-number",
+  "harness": {
+    "kind": "function",
+    "method": "singleNumber",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "letter-combinations-of-a-phone-number",
+  "title": "Letter Combinations of a Phone Number",
+  "pattern": "backtracking",
+  "difficulty": "Medium",
+  "leetcode": "letter-combinations-of-a-phone-number",
+  "harness": {
+    "kind": "function",
+    "method": "letterCombinations",
+    "params": [
+      {
+        "name": "digits",
+        "type": "string"
+      }
+    ],
+    "returns": "list<string>",
+    "compare": "unordered"
+  }
+}

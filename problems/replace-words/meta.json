@@ -1,0 +1,22 @@
+{
+  "slug": "replace-words",
+  "title": "Replace Words",
+  "pattern": "tries",
+  "difficulty": "Medium",
+  "leetcode": "replace-words",
+  "harness": {
+    "kind": "function",
+    "method": "replaceWords",
+    "params": [
+      {
+        "name": "dictionary",
+        "type": "list<string>"
+      },
+      {
+        "name": "sentence",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  }
+}

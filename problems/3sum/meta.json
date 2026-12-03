@@ -1,0 +1,19 @@
+{
+  "slug": "3sum",
+  "title": "3Sum",
+  "pattern": "two-pointers",
+  "difficulty": "Medium",
+  "leetcode": "3sum",
+  "harness": {
+    "kind": "function",
+    "method": "threeSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "list<list<int>>",
+    "compare": "unordered-deep"
+  }
+}

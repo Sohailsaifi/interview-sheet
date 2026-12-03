@@ -1,0 +1,23 @@
+{
+  "slug": "word-search-ii",
+  "title": "Word Search II",
+  "pattern": "tries",
+  "difficulty": "Hard",
+  "leetcode": "word-search-ii",
+  "harness": {
+    "kind": "function",
+    "method": "findWords",
+    "params": [
+      {
+        "name": "board",
+        "type": "char[][]"
+      },
+      {
+        "name": "words",
+        "type": "string[]"
+      }
+    ],
+    "returns": "list<string>",
+    "compare": "unordered"
+  }
+}

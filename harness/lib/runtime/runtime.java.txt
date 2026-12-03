@@ -1,0 +1,457 @@
+// Interview Sheet harness, Java runtime. run.mjs copies the sections a problem
+// needs into its generated Main.java (sections start with "//@@ name"), after
+// the solution. Keep this file free of backslash-u sequences: javac reads them
+// as unicode escapes even inside comments.
+
+//@@ nodes-list
+class ListNode {
+    int val;
+    ListNode next;
+    ListNode() {}
+    ListNode(int val) { this.val = val; }
+    ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+}
+
+//@@ nodes-tree
+class TreeNode {
+    int val;
+    TreeNode left;
+    TreeNode right;
+    TreeNode() {}
+    TreeNode(int val) { this.val = val; }
+    TreeNode(int val, TreeNode left, TreeNode right) {
+        this.val = val;
+        this.left = left;
+        this.right = right;
+    }
+}
+
+//@@ nodes-graph
+class Node {
+    public int val;
+    public List<Node> neighbors;
+    public Node() {
+        val = 0;
+        neighbors = new ArrayList<Node>();
+    }
+    public Node(int _val) {
+        val = _val;
+        neighbors = new ArrayList<Node>();
+    }
+    public Node(int _val, ArrayList<Node> _neighbors) {
+        val = _val;
+        neighbors = _neighbors;
+    }
+}
+
+//@@ core
+final class CsJson {
+    static final class Num {
+        final String text;
+        Num(String text) { this.text = text; }
+    }
+
+    private final String s;
+    private int i;
+
+    private CsJson(String s) { this.s = s; }
+
+    static Object parse(String text) {
+        CsJson p = new CsJson(text);
+        Object v = p.value();
+        p.ws();
+        if (p.i != text.length()) throw p.fail();
+        return v;
+    }
+
+    private IllegalStateException fail() {
+        return new IllegalStateException("harness: invalid JSON at offset " + i);
+    }
+
+    private void ws() {
+        while (i < s.length() && " \t\r\n".indexOf(s.charAt(i)) >= 0) i++;
+    }
+
+    private Object value() {
+        ws();
+        if (i >= s.length()) throw fail();
+        char c = s.charAt(i);
+        if (c == '[') {
+            i++;
+            ArrayList<Object> list = new ArrayList<Object>();
+            ws();
+            if (i < s.length() && s.charAt(i) == ']') {
+                i++;
+                return list;
+            }
+            while (true) {
+                list.add(value());
+                ws();
+                if (i >= s.length()) throw fail();
+                char d = s.charAt(i++);
+                if (d == ']') return list;
+                if (d != ',') throw fail();
+            }
+        }
+        if (c == '{') {
+            i++;
+            LinkedHashMap<String, Object> map = new LinkedHashMap<String, Object>();
+            ws();
+            if (i < s.length() && s.charAt(i) == '}') {
+                i++;
+                return map;
+            }
+            while (true) {
+                ws();
+                if (i >= s.length() || s.charAt(i) != '"') throw fail();
+                String key = string();
+                ws();
+                if (i >= s.length() || s.charAt(i) != ':') throw fail();
+                i++;
+                map.put(key, value());
+                ws();
+                if (i >= s.length()) throw fail();
+                char d = s.charAt(i++);
+                if (d == '}') return map;
+                if (d != ',') throw fail();
+            }
+        }
+        if (c == '"') return string();
+        if (s.startsWith("null", i)) {
+            i += 4;
+            return null;
+        }
+        if (s.startsWith("true", i)) {
+            i += 4;
+            return Boolean.TRUE;
+        }
+        if (s.startsWith("false", i)) {
+            i += 5;
+            return Boolean.FALSE;
+        }
+        int start = i;
+        while (i < s.length() && "+-.eE0123456789".indexOf(s.charAt(i)) >= 0) i++;
+        if (start == i) throw fail();
+        return new Num(s.substring(start, i));
+    }
+
+    private String string() {
+        i++; // the opening quote
+        StringBuilder sb = new StringBuilder();
+        while (true) {
+            if (i >= s.length()) throw fail();
+            char c = s.charAt(i++);
+            if (c == '"') return sb.toString();
+            if (c != '\\') {
+                sb.append(c);
+                continue;
+            }
+            if (i >= s.length()) throw fail();
+            char e = s.charAt(i++);
+            if (e == 'u') {
+                if (i + 4 > s.length()) throw fail();
+                sb.append((char) Integer.parseInt(s.substring(i, i + 4), 16));
+                i += 4;
+            } else if (e == '"') {
+                sb.append('"');
+            } else if (e == '\\') {
+                sb.append('\\');
+            } else if (e == '/') {
+                sb.append('/');
+            } else if (e == 'b') {
+                sb.append('\b');
+            } else if (e == 'f') {
+                sb.append('\f');
+            } else if (e == 'n') {
+                sb.append('\n');
+            } else if (e == 'r') {
+                sb.append('\r');
+            } else if (e == 't') {
+                sb.append('\t');
+            } else {
+                throw fail();
+            }
+        }
+    }
+}
+
+final class Cs {
+    static final class Bad extends RuntimeException {
+        Bad(String msg) { super(msg); }
+    }
+
+    static int call = -1;
+    static String solutionFile = "Solution.java";
+
+    static void emit(int t, String status, double ms, String payload) {
+        StringBuilder sb = new StringBuilder();
+        sb.append("@@cs@@").append(t).append(' ').append(status).append(' ');
+        sb.append(String.format(Locale.ROOT, "%.3f", ms)).append(' ').append(payload).append('\n');
+        System.out.print(sb);
+        System.out.flush();
+    }
+
+    static void emitError(int t, String status, String msg) {
+        StringBuilder sb = new StringBuilder("{\"msg\":");
+        quote(sb, msg);
+        if (call >= 0) sb.append(",\"call\":").append(call);
+        sb.append('}');
+        emit(t, status, 0, sb.toString());
+    }
+
+    static String describe(Throwable e) {
+        String text = e.getClass().getName();
+        if (e.getMessage() != null) text += ": " + e.getMessage();
+        for (StackTraceElement f : e.getStackTrace()) {
+            if (solutionFile.equals(f.getFileName())) {
+                text += " (Solution.java line " + f.getLineNumber() + ", in " + f.getMethodName() + ")";
+                break;
+            }
+        }
+        return text;
+    }
+
+    static void quote(StringBuilder sb, String s) {
+        sb.append('"');
+        for (int k = 0; k < s.length(); k++) {
+            char c = s.charAt(k);
+            if (c == '"') {
+                sb.append('\\').append('"');
+            } else if (c == '\\') {
+                sb.append('\\').append('\\');
+            } else if (c == '\n') {
+                sb.append('\\').append('n');
+            } else if (c == '\r') {
+                sb.append('\\').append('r');
+            } else if (c == '\t') {
+                sb.append('\\').append('t');
+            } else if (c < 0x20 || c > 0x7e) {
+                sb.append('\\').append('u').append(String.format(Locale.ROOT, "%04x", (int) c));
+            } else {
+                sb.append(c);
+            }
+        }
+        sb.append('"');
+    }
+
+    @SuppressWarnings("unchecked")
+    static List<Object> arr(Object o) {
+        if (!(o instanceof List)) throw new IllegalStateException("harness: test data should be a list");
+        return (List<Object>) o;
+    }
+
+    @SuppressWarnings("unchecked")
+    static Map<String, Object> obj(Object o) {
+        if (!(o instanceof Map)) throw new IllegalStateException("harness: test data should be an object");
+        return (Map<String, Object>) o;
+    }
+
+    static String num(Object o) {
+        if (!(o instanceof CsJson.Num)) throw new IllegalStateException("harness: test data should be a number");
+        return ((CsJson.Num) o).text;
+    }
+
+    static int cv_int(Object o) { return Integer.parseInt(num(o)); }
+    static long cv_long(Object o) { return Long.parseLong(num(o)); }
+    static double cv_double(Object o) { return Double.parseDouble(num(o)); }
+    static boolean cv_bool(Object o) { return (Boolean) o; }
+    static String cv_string(Object o) { return (String) o; }
+    static char cv_char(Object o) { return ((String) o).charAt(0); }
+
+    static void sw_int(StringBuilder sb, int v) { sb.append(v); }
+    static void sw_long(StringBuilder sb, long v) { sb.append(v); }
+    static void sw_double(StringBuilder sb, double v) {
+        if (Double.isNaN(v)) sb.append("\"NaN\"");
+        else if (Double.isInfinite(v)) sb.append(v > 0 ? "\"Infinity\"" : "\"-Infinity\"");
+        else sb.append(v);
+    }
+    static void sw_bool(StringBuilder sb, boolean v) { sb.append(v); }
+    static void sw_string(StringBuilder sb, String v) {
+        if (v == null) sb.append("null");
+        else quote(sb, v);
+    }
+    static void sw_char(StringBuilder sb, char v) { quote(sb, String.valueOf(v)); }
+}
+
+//@@ list
+final class CsList {
+    static ListNode make(Object values, ArrayList<ListNode> nodes, int pos) {
+        for (Object x : Cs.arr(values)) nodes.add(new ListNode(Cs.cv_int(x)));
+        for (int k = 0; k + 1 < nodes.size(); k++) nodes.get(k).next = nodes.get(k + 1);
+        if (!nodes.isEmpty() && pos >= 0) nodes.get(nodes.size() - 1).next = nodes.get(pos);
+        return nodes.isEmpty() ? null : nodes.get(0);
+    }
+
+    static ListNode cv(Object o) {
+        return make(o, new ArrayList<ListNode>(), -1);
+    }
+
+    static ListNode cycle(Object o, ArrayList<ListNode> nodes) {
+        Map<String, Object> m = Cs.obj(o);
+        return make(m.get("values"), nodes, Cs.cv_int(m.get("pos")));
+    }
+
+    static void sw(StringBuilder sb, ListNode head) {
+        Set<ListNode> seen = Collections.newSetFromMap(new IdentityHashMap<ListNode, Boolean>());
+        sb.append('[');
+        int n = 0;
+        for (ListNode cur = head; cur != null; cur = cur.next) {
+            if (!seen.add(cur)) throw new Cs.Bad("the list has a cycle (node " + n + " links back to an earlier node)");
+            if (n++ > 0) sb.append(',');
+            sb.append(cur.val);
+        }
+        sb.append(']');
+    }
+
+    static void swRef(StringBuilder sb, ListNode r, ArrayList<ListNode> nodes) {
+        if (r == null) {
+            sb.append("null");
+            return;
+        }
+        for (int k = 0; k < nodes.size(); k++) {
+            if (nodes.get(k) == r) {
+                sb.append(k);
+                return;
+            }
+        }
+        throw new Cs.Bad("returned a node that is not part of the input list (return one of the list's own nodes, or null)");
+    }
+}
+
+//@@ tree
+final class CsTree {
+    static TreeNode make(Object o, ArrayList<TreeNode> nodes) {
+        List<Object> a = Cs.arr(o);
+        if (a.isEmpty()) return null;
+        TreeNode root = new TreeNode(Cs.cv_int(a.get(0)));
+        nodes.add(root);
+        ArrayDeque<TreeNode> queue = new ArrayDeque<TreeNode>();
+        queue.add(root);
+        int i = 1;
+        while (!queue.isEmpty() && i < a.size()) {
+            TreeNode node = queue.poll();
+            if (i < a.size() && a.get(i) != null) {
+                node.left = new TreeNode(Cs.cv_int(a.get(i)));
+                nodes.add(node.left);
+                queue.add(node.left);
+            }
+            i++;
+            if (i < a.size() && a.get(i) != null) {
+                node.right = new TreeNode(Cs.cv_int(a.get(i)));
+                nodes.add(node.right);
+                queue.add(node.right);
+            }
+            i++;
+        }
+        return root;
+    }
+
+    static TreeNode cv(Object o) {
+        return make(o, new ArrayList<TreeNode>());
+    }
+
+    static TreeNode ref(ArrayList<TreeNode> nodes, Object o) {
+        if (o == null) return null;
+        int v = Cs.cv_int(o);
+        for (TreeNode n : nodes) {
+            if (n.val == v) return n;
+        }
+        throw new IllegalStateException("harness: no tree node has the value " + v);
+    }
+
+    static void sw(StringBuilder sb, TreeNode root) {
+        ArrayList<TreeNode> seq = new ArrayList<TreeNode>();
+        if (root != null) {
+            Set<TreeNode> seen = Collections.newSetFromMap(new IdentityHashMap<TreeNode, Boolean>());
+            seq.add(root);
+            for (int q = 0; q < seq.size(); q++) {
+                TreeNode n = seq.get(q);
+                if (n == null) continue;
+                if (!seen.add(n)) throw new Cs.Bad("the tree has a cycle or a node with two parents");
+                seq.add(n.left);
+                seq.add(n.right);
+            }
+        }
+        int end = seq.size();
+        while (end > 0 && seq.get(end - 1) == null) end--;
+        sb.append('[');
+        for (int k = 0; k < end; k++) {
+            if (k > 0) sb.append(',');
+            TreeNode n = seq.get(k);
+            if (n == null) sb.append("null");
+            else sb.append(n.val);
+        }
+        sb.append(']');
+    }
+
+    static void swRef(StringBuilder sb, TreeNode r, List<ArrayList<TreeNode>> trees) {
+        if (r == null) {
+            sb.append("null");
+            return;
+        }
+        for (ArrayList<TreeNode> nodes : trees) {
+            for (TreeNode n : nodes) {
+                if (n == r) {
+                    sb.append(r.val);
+                    return;
+                }
+            }
+        }
+        throw new Cs.Bad("returned a node that is not part of the input tree (return one of the tree's own nodes)");
+    }
+}
+
+//@@ graph
+final class CsGraph {
+    static Node make(Object o, ArrayList<Node> nodes) {
+        List<Object> adj = Cs.arr(o);
+        for (int k = 0; k < adj.size(); k++) nodes.add(new Node(k + 1));
+        for (int k = 0; k < adj.size(); k++) {
+            for (Object x : Cs.arr(adj.get(k))) nodes.get(k).neighbors.add(nodes.get(Cs.cv_int(x) - 1));
+        }
+        return nodes.isEmpty() ? null : nodes.get(0);
+    }
+
+    static void sw(StringBuilder sb, Node start, ArrayList<Node> input) {
+        if (start == null) {
+            sb.append("[]");
+            return;
+        }
+        Set<Node> seen = Collections.newSetFromMap(new IdentityHashMap<Node, Boolean>());
+        ArrayList<Node> order = new ArrayList<Node>();
+        order.add(start);
+        seen.add(start);
+        for (int k = 0; k < order.size(); k++) {
+            Node cur = order.get(k);
+            if (cur.neighbors == null) throw new Cs.Bad("node " + cur.val + " has neighbors == null");
+            for (Node nb : cur.neighbors) {
+                if (nb == null) throw new Cs.Bad("a neighbors list contains null");
+                if (seen.add(nb)) order.add(nb);
+            }
+        }
+        Set<Node> inputs = Collections.newSetFromMap(new IdentityHashMap<Node, Boolean>());
+        inputs.addAll(input);
+        for (Node x : order) {
+            if (inputs.contains(x)) throw new Cs.Bad("the returned graph reuses node " + x.val + " from the input; every node must be a new copy");
+        }
+        Node[] byVal = new Node[order.size() + 1];
+        for (Node x : order) {
+            if (x.val < 1 || x.val > order.size() || byVal[x.val] != null) {
+                throw new Cs.Bad("the returned graph's node values should be 1 to " + order.size() + " with no repeats");
+            }
+            byVal[x.val] = x;
+        }
+        sb.append('[');
+        for (int v = 1; v <= order.size(); v++) {
+            if (v > 1) sb.append(',');
+            sb.append('[');
+            int c = 0;
+            for (Node nb : byVal[v].neighbors) {
+                if (c++ > 0) sb.append(',');
+                sb.append(nb.val);
+            }
+            sb.append(']');
+        }
+        sb.append(']');
+    }
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "median-of-two-sorted-arrays",
+  "title": "Median of Two Sorted Arrays",
+  "pattern": "binary-search",
+  "difficulty": "Hard",
+  "leetcode": "median-of-two-sorted-arrays",
+  "harness": {
+    "kind": "function",
+    "method": "findMedianSortedArrays",
+    "params": [
+      {
+        "name": "nums1",
+        "type": "int[]"
+      },
+      {
+        "name": "nums2",
+        "type": "int[]"
+      }
+    ],
+    "returns": "double"
+  }
+}

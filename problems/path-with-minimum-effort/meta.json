@@ -1,0 +1,18 @@
+{
+  "slug": "path-with-minimum-effort",
+  "title": "Path With Minimum Effort",
+  "pattern": "shortest-path",
+  "difficulty": "Medium",
+  "leetcode": "path-with-minimum-effort",
+  "harness": {
+    "kind": "function",
+    "method": "minimumEffortPath",
+    "params": [
+      {
+        "name": "heights",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

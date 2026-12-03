@@ -1,0 +1,23 @@
+{
+  "slug": "minimum-height-trees",
+  "title": "Minimum Height Trees",
+  "pattern": "topological-sort",
+  "difficulty": "Medium",
+  "leetcode": "minimum-height-trees",
+  "harness": {
+    "kind": "function",
+    "method": "findMinHeightTrees",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "edges",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "list<int>",
+    "compare": "unordered"
+  }
+}

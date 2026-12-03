@@ -1,0 +1,22 @@
+{
+  "slug": "car-pooling",
+  "title": "Car Pooling",
+  "pattern": "intervals",
+  "difficulty": "Medium",
+  "leetcode": "car-pooling",
+  "harness": {
+    "kind": "function",
+    "method": "carPooling",
+    "params": [
+      {
+        "name": "trips",
+        "type": "int[][]"
+      },
+      {
+        "name": "capacity",
+        "type": "int"
+      }
+    ],
+    "returns": "bool"
+  }
+}

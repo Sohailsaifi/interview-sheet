@@ -1,0 +1,18 @@
+{
+  "slug": "average-of-levels-in-binary-tree",
+  "title": "Average of Levels in Binary Tree",
+  "pattern": "tree-bfs",
+  "difficulty": "Easy",
+  "leetcode": "average-of-levels-in-binary-tree",
+  "harness": {
+    "kind": "function",
+    "method": "averageOfLevels",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "list<double>"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "maximum-subarray",
+  "title": "Maximum Subarray",
+  "pattern": "greedy",
+  "difficulty": "Medium",
+  "leetcode": "maximum-subarray",
+  "harness": {
+    "kind": "function",
+    "method": "maxSubArray",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "reorder-list",
+  "title": "Reorder List",
+  "pattern": "linked-list",
+  "difficulty": "Medium",
+  "leetcode": "reorder-list",
+  "harness": {
+    "kind": "function",
+    "method": "reorderList",
+    "params": [
+      {
+        "name": "head",
+        "type": "ListNode"
+      }
+    ],
+    "returns": "void",
+    "inplace": "head"
+  }
+}

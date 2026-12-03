@@ -1,0 +1,22 @@
+{
+  "slug": "search-in-rotated-sorted-array",
+  "title": "Search in Rotated Sorted Array",
+  "pattern": "binary-search",
+  "difficulty": "Medium",
+  "leetcode": "search-in-rotated-sorted-array",
+  "harness": {
+    "kind": "function",
+    "method": "search",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

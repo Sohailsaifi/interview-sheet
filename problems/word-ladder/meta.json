@@ -1,0 +1,26 @@
+{
+  "slug": "word-ladder",
+  "title": "Word Ladder",
+  "pattern": "graphs",
+  "difficulty": "Hard",
+  "leetcode": "word-ladder",
+  "harness": {
+    "kind": "function",
+    "method": "ladderLength",
+    "params": [
+      {
+        "name": "beginWord",
+        "type": "string"
+      },
+      {
+        "name": "endWord",
+        "type": "string"
+      },
+      {
+        "name": "wordList",
+        "type": "list<string>"
+      }
+    ],
+    "returns": "int"
+  }
+}

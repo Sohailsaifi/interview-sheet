@@ -1,0 +1,18 @@
+{
+  "slug": "non-overlapping-intervals",
+  "title": "Non-overlapping Intervals",
+  "pattern": "intervals",
+  "difficulty": "Medium",
+  "leetcode": "non-overlapping-intervals",
+  "harness": {
+    "kind": "function",
+    "method": "eraseOverlapIntervals",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

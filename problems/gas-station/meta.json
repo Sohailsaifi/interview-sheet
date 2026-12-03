@@ -1,0 +1,22 @@
+{
+  "slug": "gas-station",
+  "title": "Gas Station",
+  "pattern": "greedy",
+  "difficulty": "Medium",
+  "leetcode": "gas-station",
+  "harness": {
+    "kind": "function",
+    "method": "canCompleteCircuit",
+    "params": [
+      {
+        "name": "gas",
+        "type": "int[]"
+      },
+      {
+        "name": "cost",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

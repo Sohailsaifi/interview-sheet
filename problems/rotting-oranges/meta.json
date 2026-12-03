@@ -1,0 +1,18 @@
+{
+  "slug": "rotting-oranges",
+  "title": "Rotting Oranges",
+  "pattern": "graphs",
+  "difficulty": "Medium",
+  "leetcode": "rotting-oranges",
+  "harness": {
+    "kind": "function",
+    "method": "orangesRotting",
+    "params": [
+      {
+        "name": "grid",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

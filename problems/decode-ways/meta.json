@@ -1,0 +1,18 @@
+{
+  "slug": "decode-ways",
+  "title": "Decode Ways",
+  "pattern": "dp-1d",
+  "difficulty": "Medium",
+  "leetcode": "decode-ways",
+  "harness": {
+    "kind": "function",
+    "method": "numDecodings",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returns": "int"
+  }
+}

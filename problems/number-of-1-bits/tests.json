@@ -1,0 +1,10 @@
+[
+  {"name":"example: 13 is 1101","args":[13],"expected":3},
+  {"name":"example: 96 is 1100000","args":[96],"expected":2},
+  {"name":"one","args":[1],"expected":1},
+  {"name":"largest int","args":[2147483647],"expected":31},
+  {"name":"a power of two","args":[1073741824],"expected":1},
+  {"name":"alternating bits","args":[1431655765],"expected":16},
+  {"name":"all but the last bit","args":[2147483646],"expected":30},
+  {"name":"255","args":[255],"expected":8}
+]

@@ -1,0 +1,18 @@
+{
+  "slug": "binary-tree-zigzag-level-order-traversal",
+  "title": "Binary Tree Zigzag Level Order Traversal",
+  "pattern": "tree-bfs",
+  "difficulty": "Medium",
+  "leetcode": "binary-tree-zigzag-level-order-traversal",
+  "harness": {
+    "kind": "function",
+    "method": "zigzagLevelOrder",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "list<list<int>>"
+  }
+}

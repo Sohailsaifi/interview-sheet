@@ -1,0 +1,22 @@
+{
+  "slug": "coin-change",
+  "title": "Coin Change",
+  "pattern": "dp-1d",
+  "difficulty": "Medium",
+  "leetcode": "coin-change",
+  "harness": {
+    "kind": "function",
+    "method": "coinChange",
+    "params": [
+      {
+        "name": "coins",
+        "type": "int[]"
+      },
+      {
+        "name": "amount",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

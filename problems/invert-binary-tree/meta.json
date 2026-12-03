@@ -1,0 +1,18 @@
+{
+  "slug": "invert-binary-tree",
+  "title": "Invert Binary Tree",
+  "pattern": "tree-dfs",
+  "difficulty": "Easy",
+  "leetcode": "invert-binary-tree",
+  "harness": {
+    "kind": "function",
+    "method": "invertTree",
+    "params": [
+      {
+        "name": "root",
+        "type": "TreeNode"
+      }
+    ],
+    "returns": "TreeNode"
+  }
+}

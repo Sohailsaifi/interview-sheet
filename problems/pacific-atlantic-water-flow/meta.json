@@ -1,0 +1,19 @@
+{
+  "slug": "pacific-atlantic-water-flow",
+  "title": "Pacific Atlantic Water Flow",
+  "pattern": "graphs",
+  "difficulty": "Medium",
+  "leetcode": "pacific-atlantic-water-flow",
+  "harness": {
+    "kind": "function",
+    "method": "pacificAtlantic",
+    "params": [
+      {
+        "name": "heights",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "list<list<int>>",
+    "compare": "unordered"
+  }
+}
